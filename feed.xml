@@ -7,15 +7,17 @@
     <atom:link href="https://rahulchaudhary-spensemoney.github.io/curiosity-files-videos/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
-      <title>Pulsars: Dead Stars That Keep Time Better Than Your Watch</title>
-      <link>https://www.youtube.com/watch?v=igVP9E_eoXY</link>
-      <guid isPermaLink="false">yt:igVP9E_eoXY</guid>
-      <pubDate>Mon, 30 Nov 2026 23:42:26 +0000</pubDate>
-      <description>In nineteen sixty-seven, a grad student spotted a blip on chart paper that ticked every one point three seconds.
+      <title>Why Scientists Trust Dark Matter They Can&#x27;t See</title>
+      <link>https://www.youtube.com/watch?v=QeLVwAqg3r4</link>
+      <guid isPermaLink="false">yt:QeLVwAqg3r4</guid>
+      <pubDate>Tue, 01 Dec 2026 23:01:44 +0000</pubDate>
+      <description>What is dark matter, and how do we know dark matter exists if nobody has ever seen it? This Space Deep Dive lays out the dark matter evidence as a detective case with four independent footprints: Vera Rubin and Kent Ford&#x27;s flat galaxy rotation curves in Andromeda (1970), the Bullet Cluster&#x27;s gravitational lensing mass sitting away from its hot gas (2006), the acoustic ripple pattern in the cosmic microwave background measured by Planck (2018), and the timetable problem of building galaxies without it. Then the honest part: LUX-ZEPLIN (July 2023) and XENONnT (March 2023) have found no particle, and modified gravity (MOND) is a real alternative that fits some clues but struggles with others. Dark matter explained without hype.
 
-#shorts #space #astronomy #pulsar #universe #science #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=igVP9E_eoXY" medium="video" duration="43" />
-      <media:thumbnail url="https://i.ytimg.com/vi/igVP9E_eoXY/maxresdefault.jpg" />
+Measured values used, with sources:
+- Rubin &amp; Ford 1970, ApJ 159, 379: flat rotation curve in M31 out to 24 kpc; enclosed mass 1.8 x 10^11 solar masses. https://articles.adsabs.harvard.edu/pdf/1970ApJ...159..379R
+- NASA/Hubble 2006 Bullet Cluster release: lensing </description>
+      <media:content url="https://www.youtube.com/watch?v=QeLVwAqg3r4" medium="video" duration="458" />
+      <media:thumbnail url="https://i.ytimg.com/vi/QeLVwAqg3r4/maxresdefault.jpg" />
     </item>
     <item>
       <title>Post-it Notes Exist Because a 3M Glue Failed for Twelve Years</title>
@@ -29,6 +31,17 @@
       <media:thumbnail url="https://i.ytimg.com/vi/1dlNpymhi9M/maxresdefault.jpg" />
     </item>
     <item>
+      <title>Pulsars: Dead Stars That Keep Time Better Than Your Watch</title>
+      <link>https://www.youtube.com/watch?v=igVP9E_eoXY</link>
+      <guid isPermaLink="false">yt:igVP9E_eoXY</guid>
+      <pubDate>Mon, 30 Nov 2026 23:42:26 +0000</pubDate>
+      <description>In nineteen sixty-seven, a grad student spotted a blip on chart paper that ticked every one point three seconds.
+
+#shorts #space #astronomy #pulsar #universe #science #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=igVP9E_eoXY" medium="video" duration="43" />
+      <media:thumbnail url="https://i.ytimg.com/vi/igVP9E_eoXY/maxresdefault.jpg" />
+    </item>
+    <item>
       <title>Plastic Was Invented to Save Elephants From the Billiard Table</title>
       <link>https://www.youtube.com/watch?v=FNTK-oXPSHI</link>
       <guid isPermaLink="false">yt:FNTK-oXPSHI</guid>
@@ -38,18 +51,6 @@
 #shorts #history #invention #science #plastic #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=FNTK-oXPSHI" medium="video" duration="49" />
       <media:thumbnail url="https://i.ytimg.com/vi/FNTK-oXPSHI/maxresdefault.jpg" />
-    </item>
-    <item>
-      <title>GPS Satellites Run Fast on Purpose</title>
-      <link>https://www.youtube.com/watch?v=vkOSrud9urw</link>
-      <guid isPermaLink="false">yt:vkOSrud9urw</guid>
-      <pubDate>Mon, 23 Nov 2026 17:34:23 +0000</pubDate>
-      <description>GPS satellites carry clocks that run fast on purpose, by thirty-eight microseconds every day.
-
-Full video: https://youtu.be/iqtqlGVn1OE
-#GPS #Relativity #Einstein #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=vkOSrud9urw" medium="video" duration="45" />
-      <media:thumbnail url="https://i.ytimg.com/vi/vkOSrud9urw/maxresdefault.jpg" />
     </item>
     <item>
       <title>The 1977 Satellite With Einstein Switched Off</title>
@@ -64,7 +65,19 @@ Full video: https://youtu.be/iqtqlGVn1OE
       <media:thumbnail url="https://i.ytimg.com/vi/4Fw8O55-oMk/maxresdefault.jpg" />
     </item>
     <item>
-      <title>GPS Relativity: The 38 Microseconds That Keep You Found</title>
+      <title>GPS Satellites Run Fast on Purpose</title>
+      <link>https://www.youtube.com/watch?v=vkOSrud9urw</link>
+      <guid isPermaLink="false">yt:vkOSrud9urw</guid>
+      <pubDate>Mon, 23 Nov 2026 17:34:23 +0000</pubDate>
+      <description>GPS satellites carry clocks that run fast on purpose, by thirty-eight microseconds every day.
+
+Full video: https://youtu.be/iqtqlGVn1OE
+#GPS #Relativity #Einstein #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=vkOSrud9urw" medium="video" duration="45" />
+      <media:thumbnail url="https://i.ytimg.com/vi/vkOSrud9urw/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>GPS Needs Einstein: Clocks Drift 38 Microseconds a Day</title>
       <link>https://www.youtube.com/watch?v=iqtqlGVn1OE</link>
       <guid isPermaLink="false">yt:iqtqlGVn1OE</guid>
       <pubDate>Sun, 22 Nov 2026 17:12:27 +0000</pubDate>
@@ -84,18 +97,6 @@ Chapters
       <media:thumbnail url="https://i.ytimg.com/vi/iqtqlGVn1OE/maxresdefault.jpg" />
     </item>
     <item>
-      <title>A 14-year-old can legally work exactly 3 hours on a school day</title>
-      <link>https://www.youtube.com/watch?v=DbG2Ep_tYeI</link>
-      <guid isPermaLink="false">yt:DbG2Ep_tYeI</guid>
-      <pubDate>Thu, 19 Nov 2026 03:51:18 +0000</pubDate>
-      <description>A fourteen-year-old in America can legally work three hours on a school day. Not four. Three. And the clock stops at seven p.m.
-
-Full video: https://youtu.be/7iPMpNj6RYE
-#ChildComedy #HowItWorks #CuriosityFiles #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=DbG2Ep_tYeI" medium="video" duration="45" />
-      <media:thumbnail url="https://i.ytimg.com/vi/DbG2Ep_tYeI/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>The 15% rule every child star lives under</title>
       <link>https://www.youtube.com/watch?v=rLgpxWYh-qA</link>
       <guid isPermaLink="false">yt:rLgpxWYh-qA</guid>
@@ -108,7 +109,19 @@ Full video: https://youtu.be/7iPMpNj6RYE
       <media:thumbnail url="https://i.ytimg.com/vi/rLgpxWYh-qA/maxresdefault.jpg" />
     </item>
     <item>
-      <title>How Child Comedy Actually Works (It&#x27;s Not a Loophole)</title>
+      <title>A 14-year-old can legally work exactly 3 hours on a school day</title>
+      <link>https://www.youtube.com/watch?v=DbG2Ep_tYeI</link>
+      <guid isPermaLink="false">yt:DbG2Ep_tYeI</guid>
+      <pubDate>Thu, 19 Nov 2026 03:51:18 +0000</pubDate>
+      <description>A fourteen-year-old in America can legally work three hours on a school day. Not four. Three. And the clock stops at seven p.m.
+
+Full video: https://youtu.be/7iPMpNj6RYE
+#ChildComedy #HowItWorks #CuriosityFiles #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=DbG2Ep_tYeI" medium="video" duration="45" />
+      <media:thumbnail url="https://i.ytimg.com/vi/DbG2Ep_tYeI/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Why a Kid Can Do Comedy but Can&#x27;t Flip Burgers</title>
       <link>https://www.youtube.com/watch?v=7iPMpNj6RYE</link>
       <guid isPermaLink="false">yt:7iPMpNj6RYE</guid>
       <pubDate>Tue, 17 Nov 2026 23:02:18 +0000</pubDate>
@@ -124,16 +137,16 @@ SOURCES
       <media:thumbnail url="https://i.ytimg.com/vi/7iPMpNj6RYE/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Why a pressure cooker cooks 3x faster (it&#x27;s 21 degrees)</title>
-      <link>https://www.youtube.com/watch?v=XSJMeoB6Bvs</link>
-      <guid isPermaLink="false">yt:XSJMeoB6Bvs</guid>
+      <title>The 1679 pot that gave us the safety valve</title>
+      <link>https://www.youtube.com/watch?v=gGdh_yN317w</link>
+      <guid isPermaLink="false">yt:gGdh_yN317w</guid>
       <pubDate>Mon, 16 Nov 2026 17:54:00 +0000</pubDate>
-      <description>Your pressure cooker isn&#x27;t hotter than your stove. It&#x27;s hotter than water is normally allowed to be.
+      <description>The safety valve on every steam boiler was invented for a pot of bones.
 
 Full video: https://youtu.be/NSVBIPZgTBY
 #science #howitworks #pressurecooker #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=XSJMeoB6Bvs" medium="video" duration="46" />
-      <media:thumbnail url="https://i.ytimg.com/vi/XSJMeoB6Bvs/maxresdefault.jpg" />
+      <media:content url="https://www.youtube.com/watch?v=gGdh_yN317w" medium="video" duration="46" />
+      <media:thumbnail url="https://i.ytimg.com/vi/gGdh_yN317w/maxresdefault.jpg" />
     </item>
     <item>
       <title>The Eye of God Nebula Is a Dying Star Seen Straight Down Its Throat</title>
@@ -147,19 +160,19 @@ Full video: https://youtu.be/NSVBIPZgTBY
       <media:thumbnail url="https://i.ytimg.com/vi/JTn-5mwtxt8/maxresdefault.jpg" />
     </item>
     <item>
-      <title>The 1679 pot that gave us the safety valve</title>
-      <link>https://www.youtube.com/watch?v=gGdh_yN317w</link>
-      <guid isPermaLink="false">yt:gGdh_yN317w</guid>
+      <title>Why a pressure cooker cooks 3x faster (it&#x27;s 21 degrees)</title>
+      <link>https://www.youtube.com/watch?v=XSJMeoB6Bvs</link>
+      <guid isPermaLink="false">yt:XSJMeoB6Bvs</guid>
       <pubDate>Mon, 16 Nov 2026 17:54:00 +0000</pubDate>
-      <description>The safety valve on every steam boiler was invented for a pot of bones.
+      <description>Your pressure cooker isn&#x27;t hotter than your stove. It&#x27;s hotter than water is normally allowed to be.
 
 Full video: https://youtu.be/NSVBIPZgTBY
 #science #howitworks #pressurecooker #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=gGdh_yN317w" medium="video" duration="46" />
-      <media:thumbnail url="https://i.ytimg.com/vi/gGdh_yN317w/maxresdefault.jpg" />
+      <media:content url="https://www.youtube.com/watch?v=XSJMeoB6Bvs" medium="video" duration="46" />
+      <media:thumbnail url="https://i.ytimg.com/vi/XSJMeoB6Bvs/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Pressure Cooker Physics: Why 21 °C Cuts Cooking by ~70%</title>
+      <title>Denis Papin&#x27;s 1679 Steam Digester Changed Cooking</title>
       <link>https://www.youtube.com/watch?v=NSVBIPZgTBY</link>
       <guid isPermaLink="false">yt:NSVBIPZgTBY</guid>
       <pubDate>Sun, 15 Nov 2026 22:38:21 +0000</pubDate>
@@ -185,16 +198,16 @@ SOURCES
       <media:thumbnail url="https://i.ytimg.com/vi/ssvO9o8XzNI/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Could You Run on Water in Lower Gravity?</title>
-      <link>https://www.youtube.com/watch?v=zC8zGEKoIfA</link>
-      <guid isPermaLink="false">yt:zC8zGEKoIfA</guid>
+      <title>Why Basilisk Lizards Run on Water (and We Don’t)</title>
+      <link>https://www.youtube.com/watch?v=WkYDlgzPJOo</link>
+      <guid isPermaLink="false">yt:WkYDlgzPJOo</guid>
       <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
-      <description>A lab actually tested “running on water”… by turning gravity down.
+      <description>Basilisk lizards sprint on water. Why can’t we?
 
 Full video: https://youtu.be/OaVXr1ZTN-A
 #science #physics #fluiddynamics #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=zC8zGEKoIfA" medium="video" duration="38" />
-      <media:thumbnail url="https://i.ytimg.com/vi/zC8zGEKoIfA/maxresdefault.jpg" />
+      <media:content url="https://www.youtube.com/watch?v=WkYDlgzPJOo" medium="video" duration="34" />
+      <media:thumbnail url="https://i.ytimg.com/vi/WkYDlgzPJOo/maxresdefault.jpg" />
     </item>
     <item>
       <title>Roman Bridges Still Stand 2,000 Years Later. It Wasn&#x27;t Luck.</title>
@@ -219,16 +232,16 @@ Full video: https://youtu.be/OaVXr1ZTN-A
       <media:thumbnail url="https://i.ytimg.com/vi/FfeYxZ29YMM/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Why Basilisk Lizards Run on Water (and We Don’t)</title>
-      <link>https://www.youtube.com/watch?v=WkYDlgzPJOo</link>
-      <guid isPermaLink="false">yt:WkYDlgzPJOo</guid>
+      <title>Could You Run on Water in Lower Gravity?</title>
+      <link>https://www.youtube.com/watch?v=zC8zGEKoIfA</link>
+      <guid isPermaLink="false">yt:zC8zGEKoIfA</guid>
       <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
-      <description>Basilisk lizards sprint on water. Why can’t we?
+      <description>A lab actually tested “running on water”… by turning gravity down.
 
 Full video: https://youtu.be/OaVXr1ZTN-A
 #science #physics #fluiddynamics #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=WkYDlgzPJOo" medium="video" duration="34" />
-      <media:thumbnail url="https://i.ytimg.com/vi/WkYDlgzPJOo/maxresdefault.jpg" />
+      <media:content url="https://www.youtube.com/watch?v=zC8zGEKoIfA" medium="video" duration="38" />
+      <media:thumbnail url="https://i.ytimg.com/vi/zC8zGEKoIfA/maxresdefault.jpg" />
     </item>
     <item>
       <title>Walk on Water Physics: Why Humans Can’t (But Lizards Can)</title>

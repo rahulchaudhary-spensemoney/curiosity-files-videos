@@ -1,34 +1,54 @@
 # Curiosity Files — Full AI Search Knowledge Index
 > joyful kids learning songs, counting, animals & calm bedtime stories
 
-## Pulsars: Dead Stars That Keep Time Better Than Your Watch
-Watch: https://www.youtube.com/watch?v=igVP9E_eoXY
-Summary: In nineteen sixty-seven, a grad student spotted a blip on chart paper that ticked every one point three seconds.
+## Why Scientists Trust Dark Matter They Can't See
+Watch: https://www.youtube.com/watch?v=QeLVwAqg3r4
+Summary: What is dark matter, and how do we know dark matter exists if nobody has ever seen it? This Space Deep Dive lays out the dark matter evidence as a detective case with four independent footprints: Vera Rubin and Kent Ford's flat galaxy rotation curves in Andromeda (1970), the Bullet Cluster's gravitational lensing mass sitting away from its hot gas (2006), the acoustic ripple pattern in the cosmic microwave background measured by Planck (2018), and the timetable problem of building galaxies without it. Then the honest part: LUX-ZEPLIN (July 2023) and XENONnT (March 2023) have found no particle, and modified gravity (MOND) is a real alternative that fits some clues but struggles with others. Dark matter explained without hype.
 
-#shorts #space #astronomy #pulsar #universe #science #Shorts
+Measured values used, with sources:
+- Rubin & Ford 1970, ApJ 159, 379: flat rotation curve in M31 out to 24 kpc; enclosed mass 1.8 x 10^11 solar masses. https://articles.adsabs.harvard.edu/pdf/1970ApJ...159..379R
+- NASA/Hubble 2006 Bullet Cluster release: lensing 
+  - **The Case**: A detective doesn't need to see the burglar. Footprints will do. Dark matter is a footprint case: nobody has ever seen the thing itself, but everyone can measure its pull on what's around it.
+  - **The Case**: And dark doesn't mean mysterious energy or a fancy word for ignorance. It means something with mass that gives off no light at all. Clue one starts with a spinning galaxy.
+  - **Clue One Too Fast**: Think of the solar system. Mercury, hugging the Sun, orbits at about forty-seven kilometres per second. Neptune, far out, crawls at about five. Further from the mass means slower. That's Newton, checked for centuries.
+  - **Clue One Too Fast**: Galaxies should do the same. Their bright central bulge holds most of the visible stars, so stars near the faint edge ought to drift slowly, like Neptune.
+  - **Clue One Too Fast**: In nineteen seventy, Vera Rubin and Kent Ford went to check, using a new spectrograph sensitive enough to read faint gas at the edges of Andromeda, our neighbour galaxy.
+  - **Clue One Too Fast**: Rubin had only recently become the first woman officially allowed to observe at Palomar. She picked a problem everyone thought was dull. It turned out to be anything but.
+  - **Clue One Too Fast**: They measured orbit speeds out to twenty-four kiloparsecs from Andromeda's core, roughly seventy-eight thousand light-years. Then came the surprise.
+  - **Clue One Too Fast**: The outer stars were not slowing down. They moved almost as fast as the inner ones. The rotation curve, as astronomers call it, went flat. Imagine Neptune orbiting at Mercury's speed.
+  - Source: The Astrophysical Journal (ADS PDF) (https://articles.adsabs.harvard.edu/pdf/1970ApJ...159..379R)
+  - Source: NASA Science / Hubble (news release) (https://science.nasa.gov/missions/hubble/nasa-finds-direct-proof-of-dark-matter/)
+  - Source: Planck Collaboration (arXiv / A&A: Planck 2018 Results VI) (https://arxiv.org/abs/1807.06209)
+  - Source: Planck Collaboration (arXiv / A&A: Planck 2018 Results VI) (https://arxiv.org/abs/1807.06209)
+  - Source: LUX‑ZEPLIN Collaboration (Physical Review Letters) (https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.131.041002)
 ## Post-it Notes Exist Because a 3M Glue Failed for Twelve Years
 Watch: https://www.youtube.com/watch?v=1dlNpymhi9M
 Summary: The glue on a Post-it note was a failure for twelve years before anyone wanted it.
 
 #shorts #invention #science #history #postit #Shorts
+## Pulsars: Dead Stars That Keep Time Better Than Your Watch
+Watch: https://www.youtube.com/watch?v=igVP9E_eoXY
+Summary: In nineteen sixty-seven, a grad student spotted a blip on chart paper that ticked every one point three seconds.
+
+#shorts #space #astronomy #pulsar #universe #science #Shorts
 ## Plastic Was Invented to Save Elephants From the Billiard Table
 Watch: https://www.youtube.com/watch?v=FNTK-oXPSHI
 Summary: Plastic was invented to save elephants. Seriously.
 
 #shorts #history #invention #science #plastic #Shorts
-## GPS Satellites Run Fast on Purpose
-Watch: https://www.youtube.com/watch?v=vkOSrud9urw
-Summary: GPS satellites carry clocks that run fast on purpose, by thirty-eight microseconds every day.
-
-Full video: https://youtu.be/iqtqlGVn1OE
-#GPS #Relativity #Einstein #Shorts
 ## The 1977 Satellite With Einstein Switched Off
 Watch: https://www.youtube.com/watch?v=4Fw8O55-oMk
 Summary: In nineteen seventy-seven, engineers launched a satellite with Einstein switched off. On purpose.
 
 Full video: https://youtu.be/iqtqlGVn1OE
 #GPS #Relativity #Einstein #Shorts
-## GPS Relativity: The 38 Microseconds That Keep You Found
+## GPS Satellites Run Fast on Purpose
+Watch: https://www.youtube.com/watch?v=vkOSrud9urw
+Summary: GPS satellites carry clocks that run fast on purpose, by thirty-eight microseconds every day.
+
+Full video: https://youtu.be/iqtqlGVn1OE
+#GPS #Relativity #Einstein #Shorts
+## GPS Needs Einstein: Clocks Drift 38 Microseconds a Day
 Watch: https://www.youtube.com/watch?v=iqtqlGVn1OE
 Summary: Your phone doesn't know where it is. It's a stopwatch that listens to atomic clocks in orbit, and those clocks would run about 38 microseconds a day fast if engineers hadn't built Einstein into the hardware. In this file: how trilateration from four satellites works, why each satellite carries cesium and rubidium atomic clocks, the special relativity slow-down (about −7 µs/day) and the general relativity speed-up (about +45 µs/day), why 38 µs is roughly 11 km of ranging error, the deliberately mis-set 10.22999999543 MHz clock frequency, the ground and differential corrections that sit on top, and the 1977 NTS-2 satellite that tested the prediction with the correction switched off.
 
@@ -55,19 +75,19 @@ Chapters
   - Source: Neil Ashby, "Relativity in the Global Positioning System", Living Reviews in Rel (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/)
   - Source: Neil Ashby, "Relativity in the Global Positioning System", Living Reviews in Rel (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/)
   - Source: OpenStax (Astronomy 2e) — summary of GPS relativity numbers (https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity)
-## A 14-year-old can legally work exactly 3 hours on a school day
-Watch: https://www.youtube.com/watch?v=DbG2Ep_tYeI
-Summary: A fourteen-year-old in America can legally work three hours on a school day. Not four. Three. And the clock stops at seven p.m.
-
-Full video: https://youtu.be/7iPMpNj6RYE
-#ChildComedy #HowItWorks #CuriosityFiles #Shorts
 ## The 15% rule every child star lives under
 Watch: https://www.youtube.com/watch?v=rLgpxWYh-qA
 Summary: In California, fifteen percent of every child performer's paycheque gets locked in an account their parents can't touch. Here's why.
 
 Full video: https://youtu.be/7iPMpNj6RYE
 #ChildComedy #HowItWorks #CuriosityFiles #Shorts
-## How Child Comedy Actually Works (It's Not a Loophole)
+## A 14-year-old can legally work exactly 3 hours on a school day
+Watch: https://www.youtube.com/watch?v=DbG2Ep_tYeI
+Summary: A fourteen-year-old in America can legally work three hours on a school day. Not four. Three. And the clock stops at seven p.m.
+
+Full video: https://youtu.be/7iPMpNj6RYE
+#ChildComedy #HowItWorks #CuriosityFiles #Shorts
+## Why a Kid Can Do Comedy but Can't Flip Burgers
 Watch: https://www.youtube.com/watch?v=7iPMpNj6RYE
 Summary: A nine-year-old can headline a comedy show but can't be hired to stack shelves. How? This file walks through the machinery behind child performers: the US federal minimum working age of 14, the hour caps for 14- and 15-year-olds, the 17 Hazardous Occupations Orders, the federal performer carve-out, the Jackie Coogan scandal that produced California's Coogan Law and its 15% blocked trust account, and England's council-issued child performance licence with its 21-day lead time. We also say plainly where the evidence runs out.
 
@@ -90,9 +110,9 @@ SOURCES
   - Source: U.S. Department of Labor – Field Operations Handbook, Chapter 33 (Child Labor) (https://www.dol.gov/agencies/whd/field-operations-handbook/Chapter-33)
   - Source: SAG‑AFTRA (summary and text of Coogan Law) (https://www.sagaftra.org/membership-benefits/young-performers/coogan-law)
   - Source: Justia — California Family Code §6753 (Coogan Trust Account) (https://law.justia.com/codes/california/code-fam/division-11/part-3/chapter-3/section-6753/)
-## Why a pressure cooker cooks 3x faster (it's 21 degrees)
-Watch: https://www.youtube.com/watch?v=XSJMeoB6Bvs
-Summary: Your pressure cooker isn't hotter than your stove. It's hotter than water is normally allowed to be.
+## The 1679 pot that gave us the safety valve
+Watch: https://www.youtube.com/watch?v=gGdh_yN317w
+Summary: The safety valve on every steam boiler was invented for a pot of bones.
 
 Full video: https://youtu.be/NSVBIPZgTBY
 #science #howitworks #pressurecooker #Shorts
@@ -101,13 +121,13 @@ Watch: https://www.youtube.com/watch?v=JTn-5mwtxt8
 Summary: That's not an eye. It's a star dying, and we're looking straight down its throat.
 
 #shorts #astronomy #space #universe #nebula #Shorts
-## The 1679 pot that gave us the safety valve
-Watch: https://www.youtube.com/watch?v=gGdh_yN317w
-Summary: The safety valve on every steam boiler was invented for a pot of bones.
+## Why a pressure cooker cooks 3x faster (it's 21 degrees)
+Watch: https://www.youtube.com/watch?v=XSJMeoB6Bvs
+Summary: Your pressure cooker isn't hotter than your stove. It's hotter than water is normally allowed to be.
 
 Full video: https://youtu.be/NSVBIPZgTBY
 #science #howitworks #pressurecooker #Shorts
-## Pressure Cooker Physics: Why 21 °C Cuts Cooking by ~70%
+## Denis Papin's 1679 Steam Digester Changed Cooking
 Watch: https://www.youtube.com/watch?v=NSVBIPZgTBY
 Summary: A pressure cooker doesn't add more heat, it changes what water is allowed to do. Seal the pot, hold it at about 15 psi above atmospheric, and water's boiling point climbs from 100 °C to roughly 121 °C (250 °F). Because many cooking reactions roughly double in speed for every 10 °C, that modest jump can cut cooking times by around two thirds. In this file: the physics of vapour pressure, the Q10 rule of thumb (and its limits), Denis Papin's 1679 steam digester demonstrated at the Royal Society, the weighted safety valve that is widely credited as the first of its kind, how that idea fed into early steam engines, why modern cookers have four layers of safety, and what the hiss actually is.
 
@@ -134,9 +154,9 @@ Watch: https://www.youtube.com/watch?v=ssvO9o8XzNI
 Summary: A chemist knocked a glass flask off a shelf, and it refused to shatter.
 
 #shorts #invention #science #howitworks #history #windshield #curiosity #Shorts
-## Could You Run on Water in Lower Gravity?
-Watch: https://www.youtube.com/watch?v=zC8zGEKoIfA
-Summary: A lab actually tested “running on water”… by turning gravity down.
+## Why Basilisk Lizards Run on Water (and We Don’t)
+Watch: https://www.youtube.com/watch?v=WkYDlgzPJOo
+Summary: Basilisk lizards sprint on water. Why can’t we?
 
 Full video: https://youtu.be/OaVXr1ZTN-A
 #science #physics #fluiddynamics #Shorts
@@ -150,9 +170,9 @@ Watch: https://www.youtube.com/watch?v=FfeYxZ29YMM
 Summary: Your toilet is a tiny siphon that saved cities.
 
 #howtoiletswork #engineering #history #sewers #plumbing #CuriosityFiles #toilettech #science #Shorts
-## Why Basilisk Lizards Run on Water (and We Don’t)
-Watch: https://www.youtube.com/watch?v=WkYDlgzPJOo
-Summary: Basilisk lizards sprint on water. Why can’t we?
+## Could You Run on Water in Lower Gravity?
+Watch: https://www.youtube.com/watch?v=zC8zGEKoIfA
+Summary: A lab actually tested “running on water”… by turning gravity down.
 
 Full video: https://youtu.be/OaVXr1ZTN-A
 #science #physics #fluiddynamics #Shorts
