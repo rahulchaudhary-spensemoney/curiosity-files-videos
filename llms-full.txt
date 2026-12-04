@@ -1,6 +1,33 @@
 # Curiosity Files — Full AI Search Knowledge Index
 > joyful kids learning songs, counting, animals & calm bedtime stories
 
+## Why Isn't the Night Sky Bright as the Sun
+Watch: https://www.youtube.com/watch?v=-6SCVa85Ego
+Summary: Why is the night sky dark? If the universe were endless, eternal and full of stars, every direction you looked should end on a star and the night should blaze like the Sun. That is Olbers' paradox, posed by Heinrich Olbers in 1823, and this calm bedtime science story walks through it with Pip and Hoot: the rings-of-stars argument, why cosmic dust can't save the day, the poet Edgar Allan Poe's surprising 1848 guess in Eureka, and the two real answers from modern cosmology. The universe has a birthday (about 13.8 billion years, measured by Planck 2018) and space is stretching, which redshifts the oldest light out of view. The twist: the sky really is glowing in every direction, in microwaves, the cosmic microwave background at 2.725 K.
+
+A gentle, sourced explainer for curious kids and the grown-ups watching with them, somewhere between a space deep dive and a relaxing bedtime story.
+
+Which numbers are measured and which are pictures?
+- 13.799 ± 0.024 billion years: measured (Planck 2018 
+  - **The Puzzle**: Imagine you're tucked up in bed, looking out the window. Up above, the sky is dark and dotted with twinkly stars. Cosy, calm, and completely normal, right?
+  - **The Puzzle**: Well, in eighteen twenty-three, a German astronomer named Heinrich Olbers looked at that same dark sky and asked a question nobody could answer. Why is it dark at all?
+  - **The Puzzle**: Here's his thinking. Back then, many people believed the universe went on forever, had always existed, and was sprinkled with stars everywhere, all the way out.
+  - **The Puzzle**: Now picture standing in a forest that never ends. Look in any direction, and sooner or later your eyes bump into a tree trunk. You can't see past the trees.
+  - **The Puzzle**: Stars should work the same way. In a forever universe, every single direction you look should eventually land on a star. Every tiny patch of sky would be star-coloured.
+  - **The Puzzle**: And if every patch of sky were star-coloured, the night sky wouldn't be dark. It would blaze like the surface of the Sun, all night long, in every direction.
+  - **Rings of Stars**: But wait, you might say. Faraway stars are tiny and faint. Surely they don't count? Olbers thought of that too, and here's the clever bit.
+  - **Rings of Stars**: Imagine the stars arranged in rings around you, like ripples around a pebble dropped in a pond. Near rings, middle rings, far rings, going out and out.
+  - Source: Wikipedia — Olbers' paradox (https://en.wikipedia.org/wiki/Olbers%27_paradox)
+  - Source: Edgar Allan Poe Society of Baltimore — Eureka (essay information) (https://www.eapoe.org/works/info/peerk.htm)
+  - Source: NASA GSFC — John Mather: Cosmology history (Penzias & Wilson discovery) (https://asd.gsfc.nasa.gov/archive/mather/cosmology/history.html)
+  - Source: NASA LAMBDA — COBE FIRAS (CMB temperature result) (https://lambda.gsfc.nasa.gov/product/cobe/about_firas.html)
+  - Source: ESA / Planck Legacy Archive — Planck 2018 cosmological parameter table (https://wiki.cosmos.esa.int/planck-legacy-archive/images/6/6f/Result_table_2018_68pc_v2.pdf)
+## The Stars That Moved Too Fast
+Watch: https://www.youtube.com/watch?v=2gc1Qdq06Cg
+Summary: In nineteen seventy, Vera Rubin found stars at the edge of a galaxy breaking the rules.
+
+Full video: https://youtu.be/QeLVwAqg3r4
+#darkmatter #space #astronomy #Shorts
 ## Why Scientists Trust Dark Matter They Can't See
 Watch: https://www.youtube.com/watch?v=QeLVwAqg3r4
 Summary: What is dark matter, and how do we know dark matter exists if nobody has ever seen it? This Space Deep Dive lays out the dark matter evidence as a detective case with four independent footprints: Vera Rubin and Kent Ford's flat galaxy rotation curves in Andromeda (1970), the Bullet Cluster's gravitational lensing mass sitting away from its hot gas (2006), the acoustic ripple pattern in the cosmic microwave background measured by Planck (2018), and the timetable problem of building galaxies without it. Then the honest part: LUX-ZEPLIN (July 2023) and XENONnT (March 2023) have found no particle, and modified gravity (MOND) is a real alternative that fits some clues but struggles with others. Dark matter explained without hype.
@@ -21,16 +48,16 @@ Measured values used, with sources:
   - Source: Planck Collaboration (arXiv / A&A: Planck 2018 Results VI) (https://arxiv.org/abs/1807.06209)
   - Source: Planck Collaboration (arXiv / A&A: Planck 2018 Results VI) (https://arxiv.org/abs/1807.06209)
   - Source: LUX‑ZEPLIN Collaboration (Physical Review Letters) (https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.131.041002)
-## Post-it Notes Exist Because a 3M Glue Failed for Twelve Years
-Watch: https://www.youtube.com/watch?v=1dlNpymhi9M
-Summary: The glue on a Post-it note was a failure for twelve years before anyone wanted it.
-
-#shorts #invention #science #history #postit #Shorts
 ## Pulsars: Dead Stars That Keep Time Better Than Your Watch
 Watch: https://www.youtube.com/watch?v=igVP9E_eoXY
 Summary: In nineteen sixty-seven, a grad student spotted a blip on chart paper that ticked every one point three seconds.
 
 #shorts #space #astronomy #pulsar #universe #science #Shorts
+## Post-it Notes Exist Because a 3M Glue Failed for Twelve Years
+Watch: https://www.youtube.com/watch?v=1dlNpymhi9M
+Summary: The glue on a Post-it note was a failure for twelve years before anyone wanted it.
+
+#shorts #invention #science #history #postit #Shorts
 ## Plastic Was Invented to Save Elephants From the Billiard Table
 Watch: https://www.youtube.com/watch?v=FNTK-oXPSHI
 Summary: Plastic was invented to save elephants. Seriously.
@@ -75,15 +102,15 @@ Chapters
   - Source: Neil Ashby, "Relativity in the Global Positioning System", Living Reviews in Rel (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/)
   - Source: Neil Ashby, "Relativity in the Global Positioning System", Living Reviews in Rel (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/)
   - Source: OpenStax (Astronomy 2e) — summary of GPS relativity numbers (https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity)
-## The 15% rule every child star lives under
-Watch: https://www.youtube.com/watch?v=rLgpxWYh-qA
-Summary: In California, fifteen percent of every child performer's paycheque gets locked in an account their parents can't touch. Here's why.
-
-Full video: https://youtu.be/7iPMpNj6RYE
-#ChildComedy #HowItWorks #CuriosityFiles #Shorts
 ## A 14-year-old can legally work exactly 3 hours on a school day
 Watch: https://www.youtube.com/watch?v=DbG2Ep_tYeI
 Summary: A fourteen-year-old in America can legally work three hours on a school day. Not four. Three. And the clock stops at seven p.m.
+
+Full video: https://youtu.be/7iPMpNj6RYE
+#ChildComedy #HowItWorks #CuriosityFiles #Shorts
+## The 15% rule every child star lives under
+Watch: https://www.youtube.com/watch?v=rLgpxWYh-qA
+Summary: In California, fifteen percent of every child performer's paycheque gets locked in an account their parents can't touch. Here's why.
 
 Full video: https://youtu.be/7iPMpNj6RYE
 #ChildComedy #HowItWorks #CuriosityFiles #Shorts
@@ -116,17 +143,17 @@ Summary: The safety valve on every steam boiler was invented for a pot of bones.
 
 Full video: https://youtu.be/NSVBIPZgTBY
 #science #howitworks #pressurecooker #Shorts
-## The Eye of God Nebula Is a Dying Star Seen Straight Down Its Throat
-Watch: https://www.youtube.com/watch?v=JTn-5mwtxt8
-Summary: That's not an eye. It's a star dying, and we're looking straight down its throat.
-
-#shorts #astronomy #space #universe #nebula #Shorts
 ## Why a pressure cooker cooks 3x faster (it's 21 degrees)
 Watch: https://www.youtube.com/watch?v=XSJMeoB6Bvs
 Summary: Your pressure cooker isn't hotter than your stove. It's hotter than water is normally allowed to be.
 
 Full video: https://youtu.be/NSVBIPZgTBY
 #science #howitworks #pressurecooker #Shorts
+## The Eye of God Nebula Is a Dying Star Seen Straight Down Its Throat
+Watch: https://www.youtube.com/watch?v=JTn-5mwtxt8
+Summary: That's not an eye. It's a star dying, and we're looking straight down its throat.
+
+#shorts #astronomy #space #universe #nebula #Shorts
 ## Denis Papin's 1679 Steam Digester Changed Cooking
 Watch: https://www.youtube.com/watch?v=NSVBIPZgTBY
 Summary: A pressure cooker doesn't add more heat, it changes what water is allowed to do. Seal the pot, hold it at about 15 psi above atmospheric, and water's boiling point climbs from 100 °C to roughly 121 °C (250 °F). Because many cooking reactions roughly double in speed for every 10 °C, that modest jump can cut cooking times by around two thirds. In this file: the physics of vapour pressure, the Q10 rule of thumb (and its limits), Denis Papin's 1679 steam digester demonstrated at the Royal Society, the weighted safety valve that is widely credited as the first of its kind, how that idea fed into early steam engines, why modern cookers have four layers of safety, and what the hiss actually is.
