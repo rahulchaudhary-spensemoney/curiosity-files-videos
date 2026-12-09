@@ -3,7 +3,7 @@
   <channel>
     <title>Curiosity Files</title>
     <link>https://rahulchaudhary-spensemoney.github.io/curiosity-files-videos</link>
-    <description>joyful kids learning songs, counting, animals &amp; calm bedtime stories</description>
+    <description>how the universe, modern technology, physics paradoxes &amp; everyday inventions actually work</description>
     <atom:link href="https://rahulchaudhary-spensemoney.github.io/curiosity-files-videos/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
@@ -105,7 +105,7 @@ Full video: https://youtu.be/QeLVwAqg3r4
       <media:thumbnail url="https://i.ytimg.com/vi/MUsSHFkRvLY/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Why Isn&#x27;t the Night Sky Bright as the Sun</title>
+      <title>Why Is the Night Sky Dark if Stars Are Endless</title>
       <link>https://www.youtube.com/watch?v=-6SCVa85Ego</link>
       <guid isPermaLink="false">yt:-6SCVa85Ego</guid>
       <pubDate>Fri, 04 Dec 2026 04:38:29 +0000</pubDate>
@@ -144,17 +144,6 @@ Measured values used, with sources:
       <media:thumbnail url="https://i.ytimg.com/vi/QeLVwAqg3r4/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Pulsars: Dead Stars That Keep Time Better Than Your Watch</title>
-      <link>https://www.youtube.com/watch?v=igVP9E_eoXY</link>
-      <guid isPermaLink="false">yt:igVP9E_eoXY</guid>
-      <pubDate>Mon, 30 Nov 2026 23:42:26 +0000</pubDate>
-      <description>In nineteen sixty-seven, a grad student spotted a blip on chart paper that ticked every one point three seconds.
-
-#shorts #space #astronomy #pulsar #universe #science #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=igVP9E_eoXY" medium="video" duration="43" />
-      <media:thumbnail url="https://i.ytimg.com/vi/igVP9E_eoXY/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>Post-it Notes Exist Because a 3M Glue Failed for Twelve Years</title>
       <link>https://www.youtube.com/watch?v=1dlNpymhi9M</link>
       <guid isPermaLink="false">yt:1dlNpymhi9M</guid>
@@ -164,6 +153,17 @@ Measured values used, with sources:
 #shorts #invention #science #history #postit #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=1dlNpymhi9M" medium="video" duration="49" />
       <media:thumbnail url="https://i.ytimg.com/vi/1dlNpymhi9M/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Pulsars: Dead Stars That Keep Time Better Than Your Watch</title>
+      <link>https://www.youtube.com/watch?v=igVP9E_eoXY</link>
+      <guid isPermaLink="false">yt:igVP9E_eoXY</guid>
+      <pubDate>Mon, 30 Nov 2026 23:42:26 +0000</pubDate>
+      <description>In nineteen sixty-seven, a grad student spotted a blip on chart paper that ticked every one point three seconds.
+
+#shorts #space #astronomy #pulsar #universe #science #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=igVP9E_eoXY" medium="video" duration="43" />
+      <media:thumbnail url="https://i.ytimg.com/vi/igVP9E_eoXY/maxresdefault.jpg" />
     </item>
     <item>
       <title>Plastic Was Invented to Save Elephants From the Billiard Table</title>
@@ -177,18 +177,6 @@ Measured values used, with sources:
       <media:thumbnail url="https://i.ytimg.com/vi/FNTK-oXPSHI/maxresdefault.jpg" />
     </item>
     <item>
-      <title>GPS Satellites Run Fast on Purpose</title>
-      <link>https://www.youtube.com/watch?v=vkOSrud9urw</link>
-      <guid isPermaLink="false">yt:vkOSrud9urw</guid>
-      <pubDate>Mon, 23 Nov 2026 17:34:23 +0000</pubDate>
-      <description>GPS satellites carry clocks that run fast on purpose, by thirty-eight microseconds every day.
-
-Full video: https://youtu.be/iqtqlGVn1OE
-#GPS #Relativity #Einstein #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=vkOSrud9urw" medium="video" duration="45" />
-      <media:thumbnail url="https://i.ytimg.com/vi/vkOSrud9urw/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>The 1977 Satellite With Einstein Switched Off</title>
       <link>https://www.youtube.com/watch?v=4Fw8O55-oMk</link>
       <guid isPermaLink="false">yt:4Fw8O55-oMk</guid>
@@ -199,6 +187,18 @@ Full video: https://youtu.be/iqtqlGVn1OE
 #GPS #Relativity #Einstein #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=4Fw8O55-oMk" medium="video" duration="39" />
       <media:thumbnail url="https://i.ytimg.com/vi/4Fw8O55-oMk/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>GPS Satellites Run Fast on Purpose</title>
+      <link>https://www.youtube.com/watch?v=vkOSrud9urw</link>
+      <guid isPermaLink="false">yt:vkOSrud9urw</guid>
+      <pubDate>Mon, 23 Nov 2026 17:34:23 +0000</pubDate>
+      <description>GPS satellites carry clocks that run fast on purpose, by thirty-eight microseconds every day.
+
+Full video: https://youtu.be/iqtqlGVn1OE
+#GPS #Relativity #Einstein #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=vkOSrud9urw" medium="video" duration="45" />
+      <media:thumbnail url="https://i.ytimg.com/vi/vkOSrud9urw/maxresdefault.jpg" />
     </item>
     <item>
       <title>GPS Needs Einstein: Clocks Drift 38 Microseconds a Day</title>
@@ -322,17 +322,6 @@ SOURCES
       <media:thumbnail url="https://i.ytimg.com/vi/ssvO9o8XzNI/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Roman Bridges Still Stand 2,000 Years Later. It Wasn&#x27;t Luck.</title>
-      <link>https://www.youtube.com/watch?v=BJRAHv2AhC4</link>
-      <guid isPermaLink="false">yt:BJRAHv2AhC4</guid>
-      <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
-      <description>There&#x27;s a bridge in Rome that&#x27;s been carrying traffic since before Julius Caesar died.
-
-#shorts #science #history #engineering #rome #curiosityfiles #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=BJRAHv2AhC4" medium="video" duration="38" />
-      <media:thumbnail url="https://i.ytimg.com/vi/BJRAHv2AhC4/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>Why Basilisk Lizards Run on Water (and We Don’t)</title>
       <link>https://www.youtube.com/watch?v=WkYDlgzPJOo</link>
       <guid isPermaLink="false">yt:WkYDlgzPJOo</guid>
@@ -354,6 +343,17 @@ Full video: https://youtu.be/OaVXr1ZTN-A
 #howtoiletswork #engineering #history #sewers #plumbing #CuriosityFiles #toilettech #science #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=FfeYxZ29YMM" medium="video" duration="40" />
       <media:thumbnail url="https://i.ytimg.com/vi/FfeYxZ29YMM/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Roman Bridges Still Stand 2,000 Years Later. It Wasn&#x27;t Luck.</title>
+      <link>https://www.youtube.com/watch?v=BJRAHv2AhC4</link>
+      <guid isPermaLink="false">yt:BJRAHv2AhC4</guid>
+      <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
+      <description>There&#x27;s a bridge in Rome that&#x27;s been carrying traffic since before Julius Caesar died.
+
+#shorts #science #history #engineering #rome #curiosityfiles #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=BJRAHv2AhC4" medium="video" duration="38" />
+      <media:thumbnail url="https://i.ytimg.com/vi/BJRAHv2AhC4/maxresdefault.jpg" />
     </item>
     <item>
       <title>Could You Run on Water in Lower Gravity?</title>
