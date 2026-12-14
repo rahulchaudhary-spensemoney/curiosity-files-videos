@@ -7,6 +7,78 @@
     <atom:link href="https://rahulchaudhary-spensemoney.github.io/curiosity-files-videos/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>How Far Could You Throw on the Moon?</title>
+      <link>https://www.youtube.com/watch?v=tDsE7CDT-qM</link>
+      <guid isPermaLink="false">yt:tDsE7CDT-qM</guid>
+      <pubDate>Sat, 12 Dec 2026 21:43:30 +0000</pubDate>
+      <description>In lunar gravity, a strong throw can fly nearly 1 km.
+
+Full video: https://youtu.be/akMur537v88
+#Moon #Physics #Space #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=tDsE7CDT-qM" medium="video" duration="28" />
+      <media:thumbnail url="https://i.ytimg.com/vi/tDsE7CDT-qM/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Could You Throw a Ball Into Lunar Orbit?</title>
+      <link>https://www.youtube.com/watch?v=KzF3BxAtb9E</link>
+      <guid isPermaLink="false">yt:KzF3BxAtb9E</guid>
+      <pubDate>Sat, 12 Dec 2026 17:33:00 +0000</pubDate>
+      <description>Your best fastball on the Moon is about 47 m/s. Orbit? ~1,680 m/s.
+
+Full video: https://youtu.be/akMur537v88
+#Moon #Physics #Space #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=KzF3BxAtb9E" medium="video" duration="30" />
+      <media:thumbnail url="https://i.ytimg.com/vi/KzF3BxAtb9E/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>How Far Could You Throw on the Moon?</title>
+      <link>https://www.youtube.com/watch?v=BEKlOUhnErA</link>
+      <guid isPermaLink="false">yt:BEKlOUhnErA</guid>
+      <pubDate>Fri, 11 Dec 2026 22:37:40 +0000</pubDate>
+      <description>In lunar gravity, a strong throw can fly nearly 1 km.
+
+Full video: https://youtu.be/akMur537v88
+#Moon #Physics #Space #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=BEKlOUhnErA" medium="video" duration="28" />
+      <media:thumbnail url="https://i.ytimg.com/vi/BEKlOUhnErA/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Could You Throw a Ball Into Lunar Orbit?</title>
+      <link>https://www.youtube.com/watch?v=0896Vh8v-1g</link>
+      <guid isPermaLink="false">yt:0896Vh8v-1g</guid>
+      <pubDate>Fri, 11 Dec 2026 17:35:51 +0000</pubDate>
+      <description>Your best fastball on the Moon is about 47 m/s. Orbit? ~1,680 m/s.
+
+Full video: https://youtu.be/akMur537v88
+#Moon #Physics #Space #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=0896Vh8v-1g" medium="video" duration="30" />
+      <media:thumbnail url="https://i.ytimg.com/vi/0896Vh8v-1g/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Could You Throw a Ball Into Lunar Orbit?</title>
+      <link>https://www.youtube.com/watch?v=akMur537v88</link>
+      <guid isPermaLink="false">yt:akMur537v88</guid>
+      <pubDate>Fri, 11 Dec 2026 01:04:34 +0000</pubDate>
+      <description>Could you throw a baseball into orbit on the Moon? Short answer: no — your best fastball is tens of m/s; lunar orbit is ~1,680 m/s. But the Moon’s low gravity and vacuum let you do something amazing: nearly 1 km of range and ~35 s of hang time from an elite throw, with clean, checkable physics.
+
+Assumptions and model:
+- Vacuum (no air drag on the Moon’s surface)
+- Level ground, flat lunar plain
+- Classic projectile motion: max range at 45° launch angle, R = v^2 / g; hang time T = 2 v sinθ / g
+- Gravity treated as constant over ~1 km (gMoon = 1.62 m/s²)
+
+Headline numbers (check them):
+- Lunar surface gravity g = 1.62 m/s² — NASA GSFC NSSDC Moon Fact Sheet
+- Lunar escape velocity = 2.38 km/s — NASA GSFC NSSDC Moon Fact Sheet
+- Typical near-surface orbital velocity ≈ 1.68 km/s — NASA / LPI, The Once and Future Moon (facts table)
+- Fastest recorded MLB pitch (Statcast era reference) = 105.8 mph ≈ 47 m/s — MLB.com Statcast history
+
+Example outcomes (no air):
+- v = 40 m/s → R ≈ 0.99 km; T(45</description>
+      <media:content url="https://www.youtube.com/watch?v=akMur537v88" medium="video" duration="400" />
+      <media:thumbnail url="https://i.ytimg.com/vi/akMur537v88/maxresdefault.jpg" />
+    </item>
+    <item>
       <title>The Sky Is Glowing Right Now</title>
       <link>https://www.youtube.com/watch?v=EpEcnpoU4jk</link>
       <guid isPermaLink="false">yt:EpEcnpoU4jk</guid>
@@ -334,17 +406,6 @@ Full video: https://youtu.be/OaVXr1ZTN-A
       <media:thumbnail url="https://i.ytimg.com/vi/WkYDlgzPJOo/maxresdefault.jpg" />
     </item>
     <item>
-      <title>How the S-bend Saved Cities: Flush Toilets, Explained</title>
-      <link>https://www.youtube.com/watch?v=FfeYxZ29YMM</link>
-      <guid isPermaLink="false">yt:FfeYxZ29YMM</guid>
-      <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
-      <description>Your toilet is a tiny siphon that saved cities.
-
-#howtoiletswork #engineering #history #sewers #plumbing #CuriosityFiles #toilettech #science #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=FfeYxZ29YMM" medium="video" duration="40" />
-      <media:thumbnail url="https://i.ytimg.com/vi/FfeYxZ29YMM/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>Roman Bridges Still Stand 2,000 Years Later. It Wasn&#x27;t Luck.</title>
       <link>https://www.youtube.com/watch?v=BJRAHv2AhC4</link>
       <guid isPermaLink="false">yt:BJRAHv2AhC4</guid>
@@ -354,6 +415,17 @@ Full video: https://youtu.be/OaVXr1ZTN-A
 #shorts #science #history #engineering #rome #curiosityfiles #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=BJRAHv2AhC4" medium="video" duration="38" />
       <media:thumbnail url="https://i.ytimg.com/vi/BJRAHv2AhC4/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>How the S-bend Saved Cities: Flush Toilets, Explained</title>
+      <link>https://www.youtube.com/watch?v=FfeYxZ29YMM</link>
+      <guid isPermaLink="false">yt:FfeYxZ29YMM</guid>
+      <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
+      <description>Your toilet is a tiny siphon that saved cities.
+
+#howtoiletswork #engineering #history #sewers #plumbing #CuriosityFiles #toilettech #science #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=FfeYxZ29YMM" medium="video" duration="40" />
+      <media:thumbnail url="https://i.ytimg.com/vi/FfeYxZ29YMM/maxresdefault.jpg" />
     </item>
     <item>
       <title>Could You Run on Water in Lower Gravity?</title>

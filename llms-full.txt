@@ -1,6 +1,61 @@
 # Curiosity Files — Full AI Search Knowledge Index
 > how the universe, modern technology, physics paradoxes & everyday inventions actually work
 
+## How Far Could You Throw on the Moon?
+Watch: https://www.youtube.com/watch?v=tDsE7CDT-qM
+Summary: In lunar gravity, a strong throw can fly nearly 1 km.
+
+Full video: https://youtu.be/akMur537v88
+#Moon #Physics #Space #Shorts
+## Could You Throw a Ball Into Lunar Orbit?
+Watch: https://www.youtube.com/watch?v=KzF3BxAtb9E
+Summary: Your best fastball on the Moon is about 47 m/s. Orbit? ~1,680 m/s.
+
+Full video: https://youtu.be/akMur537v88
+#Moon #Physics #Space #Shorts
+## How Far Could You Throw on the Moon?
+Watch: https://www.youtube.com/watch?v=BEKlOUhnErA
+Summary: In lunar gravity, a strong throw can fly nearly 1 km.
+
+Full video: https://youtu.be/akMur537v88
+#Moon #Physics #Space #Shorts
+## Could You Throw a Ball Into Lunar Orbit?
+Watch: https://www.youtube.com/watch?v=0896Vh8v-1g
+Summary: Your best fastball on the Moon is about 47 m/s. Orbit? ~1,680 m/s.
+
+Full video: https://youtu.be/akMur537v88
+#Moon #Physics #Space #Shorts
+## Could You Throw a Ball Into Lunar Orbit?
+Watch: https://www.youtube.com/watch?v=akMur537v88
+Summary: Could you throw a baseball into orbit on the Moon? Short answer: no — your best fastball is tens of m/s; lunar orbit is ~1,680 m/s. But the Moon’s low gravity and vacuum let you do something amazing: nearly 1 km of range and ~35 s of hang time from an elite throw, with clean, checkable physics.
+
+Assumptions and model:
+- Vacuum (no air drag on the Moon’s surface)
+- Level ground, flat lunar plain
+- Classic projectile motion: max range at 45° launch angle, R = v^2 / g; hang time T = 2 v sinθ / g
+- Gravity treated as constant over ~1 km (gMoon = 1.62 m/s²)
+
+Headline numbers (check them):
+- Lunar surface gravity g = 1.62 m/s² — NASA GSFC NSSDC Moon Fact Sheet
+- Lunar escape velocity = 2.38 km/s — NASA GSFC NSSDC Moon Fact Sheet
+- Typical near-surface orbital velocity ≈ 1.68 km/s — NASA / LPI, The Once and Future Moon (facts table)
+- Fastest recorded MLB pitch (Statcast era reference) = 105.8 mph ≈ 47 m/s — MLB.com Statcast history
+
+Example outcomes (no air):
+- v = 40 m/s → R ≈ 0.99 km; T(45
+  - **Set the scene**: You’re on a flat lunar plain with a baseball and a good arm. No air. One sixth of Earth’s gravity. The question: could you throw it into orbit?
+  - **What counts as orbit?**: Orbit here means the sideways speed that keeps you falling around the Moon instead of down to it — about one thousand six hundred eighty metres per second near the surface.
+  - **The receipts: lunar gravity**: NASA’s Moon fact sheet lists lunar surface gravity at one point six two metres per second squared. That’s the g you’ll use for every trajectory.
+  - **The receipts: speeds**: The same sheet lists lunar escape velocity at two thousand three hundred eighty metres per second. Low lunar orbit speed is about one thousand six hundred eighty.
+  - **Your throw, on Earth vs Moon**: Major League Baseball’s fastest tracked pitch is one hundred five point eight miles per hour — roughly forty–seven metres per second. Give yourself a generous forty.
+  - **The gap, in one picture**: Your forty–seven metres per second versus one thousand six hundred eighty for orbit and two thousand three hundred eighty for escape. That’s the scale we’re dealing with.
+  - **Why surface orbit isn’t happening**: Even if you somehow launched sideways at orbital speed from the ground, the curve of your path would plow into the terrain. You need both speed and altitude. Muscles can’t supply either here.
+  - **So what can you do?**: With no air, the vacuum is your friend. Classic projectile motion says maximum range on level ground is v squared over g at forty–five degrees.
+  - Source: NASA NSSDC Moon Fact Sheet (GSFC) (https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html)
+  - Source: NASA NSSDC Moon Fact Sheet (GSFC) (https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html)
+  - Source: NASA / Lunar and Planetary Institute — 'The Once and Future Moon' (Moon facts ta (https://www.nasa.gov/pdf/143711main_Once.and.Future.Moon.pdf#page=10)
+  - Source: MLB.com (Statcast history article by Sarah Langs) (https://www.mlb.com/amp/news/speediest-plays-in-statcast-history.html)
+  - Source: PhysicsLearn (projectile motion formulas; R = v0^2 sin 2θ / g and max at 45°) (https://www.physicslearn.org/calculators/projectile-motion-calculator)
 ## The Sky Is Glowing Right Now
 Watch: https://www.youtube.com/watch?v=EpEcnpoU4jk
 Summary: Your night sky is glowing in every direction, and you can't see it.
@@ -237,16 +292,16 @@ Summary: Basilisk lizards sprint on water. Why can’t we?
 
 Full video: https://youtu.be/OaVXr1ZTN-A
 #science #physics #fluiddynamics #Shorts
-## How the S-bend Saved Cities: Flush Toilets, Explained
-Watch: https://www.youtube.com/watch?v=FfeYxZ29YMM
-Summary: Your toilet is a tiny siphon that saved cities.
-
-#howtoiletswork #engineering #history #sewers #plumbing #CuriosityFiles #toilettech #science #Shorts
 ## Roman Bridges Still Stand 2,000 Years Later. It Wasn't Luck.
 Watch: https://www.youtube.com/watch?v=BJRAHv2AhC4
 Summary: There's a bridge in Rome that's been carrying traffic since before Julius Caesar died.
 
 #shorts #science #history #engineering #rome #curiosityfiles #Shorts
+## How the S-bend Saved Cities: Flush Toilets, Explained
+Watch: https://www.youtube.com/watch?v=FfeYxZ29YMM
+Summary: Your toilet is a tiny siphon that saved cities.
+
+#howtoiletswork #engineering #history #sewers #plumbing #CuriosityFiles #toilettech #science #Shorts
 ## Could You Run on Water in Lower Gravity?
 Watch: https://www.youtube.com/watch?v=zC8zGEKoIfA
 Summary: A lab actually tested “running on water”… by turning gravity down.
