@@ -1,6 +1,60 @@
 # Curiosity Files — Full AI Search Knowledge Index
 > how the universe, modern technology, physics paradoxes & everyday inventions actually work
 
+## Parking vs Highway: Steering Torque, Measured
+Watch: https://www.youtube.com/watch?v=eRWwKIAyJng
+Summary: Parking no‑assist: ~45 N·m. Highway lane‑hold: ~10 N·m. Why?
+
+Full video: https://youtu.be/MCsaLgf3l7g
+#engineering #cars #physics #Shorts
+## Could You Hold a Lane With Dead Power Steering?
+Watch: https://www.youtube.com/watch?v=6lIxUvdO4rU
+Summary: Power steering dies at 100 km/h—could you still hold a lane?
+
+Full video: https://youtu.be/MCsaLgf3l7g
+#engineering #cars #physics #Shorts
+## Manual Steering at Speed: Can You Do It?
+Watch: https://www.youtube.com/watch?v=MCsaLgf3l7g
+Summary: Your power steering dies in the fast lane at 100 km/h. Can your hands keep a lane? The short answer—usually yes. Parking is the wrist killer; cruising is surprisingly manageable. In this explainer we put hard numbers on steering torque at speed and at a standstill, show why self‑aligning torque helps you on the move, and cite the sources you can read.
+
+Key receipts you’ll hear and see:
+- Regulators: NHTSA documents say loss of assist is the system’s safe‑state for EPS—mechanical steering remains, and owners are often instructed to stop, turn off the engine, wait ~10 s, and restart to clear a fault. Source: NHTSA PE12‑017 (owner restart instruction) p.13; NHTSA INOT‑EA04012 summary p.42.
+- Measured rolling effort: Lab tests measured about 4.9–5.5 N·m near centre with 205/55R15 tyres. Source: TU/e steering‑effort test report, Appendix B.1 results.
+- Typical steady torque: Textbook values for straight‑ahead driving are ~2–3 N·m at the wheel. Source: Vehicle Technology: Technical foundatio
+  - **The scenario, paid off immediately**: Power assist cuts out at a hundred kilometres per hour. The wheel suddenly feels heavier. Can you still steer? The short answer: for most modern cars, yes—because the steering stays mechanically connected, and the torque you need at speed i
+  - **Receipts from safety regulators**: U.S. NHTSA calls loss of assist the safe state. Electric power steering faults remove assist but the car remains steerable. Many owners’ manuals even say: stop safely, turn the car off, wait about ten seconds, then restart to reset the syst
+  - **Why parking feels impossible, but highways don’t**: At parking speeds, the tyres don’t roll; you’re scrubbing rubber against asphalt. Static friction at the contact patch, scrub radius, and caster trail all stack up. Without assist, measurements show driver torques in the tens of newton-metr
+  - **At speed, the tyre helps you**: Rolling changes the game. As the tyre slips a tiny angle, it generates a self-aligning torque through pneumatic and mechanical trail that tries to centre the wheel. That restoring moment means you often need only a few newton-metres to keep
+  - **Numbers you can feel: cruising effort**: Textbooks put steady, on-centre steering-wheel torque around two to three newton-metres in normal driving. A measured test with two hundred five fifty-five R fifteen tyres reported about five newton-metres near centre. That’s with assist di
+  - **The single comparison that matters**: Here’s the contrast: parking without assist can be roughly forty-five newton-metres at the wheel, while a highway lane-hold might be around ten, and a steady on-centre cruise is about five. Same car, different physics doing you a favour.
+  - **Value check moment**: If that one number—forty-five versus ten—just saved you a bad guess about what’s scarier, tap like so this reaches more curious drivers who love real receipts.
+  - **Mechanical link still there**: Assist failure doesn’t disconnect the wheel. Hydraulic or electric systems sit on top of a steering rack with a solid mechanical path. That’s why regulators say loss of assist does not normally present an unacceptable risk when you’re alrea
+  - Source: NHTSA defect investigation report PE12-017 (owner restart instruction) (https://static.nhtsa.gov/odi/inv/2012/INRL-PE12017-52566.pdf#page=13)
+  - Source: NHTSA investigative report (INOT-EA04012) (https://static.nhtsa.gov/odi/inv/2004/INOT-EA04012-25069.pdf#page=42)
+  - Source: TU/e (Eindhoven) steering-effort test report (Appendix B.1 results) (https://pure.tue.nl/ws/files/24858402/537564.pdf#page=92)
+  - Source: Vehicle Technology: Technical foundations of current and future motor vehicles ( (https://dokumen.pub/vehicle-technology-technical-foundations-of-current-and-future-motor-vehicles-9783110595703-9783110595697.html)
+  - Source: Doctoral thesis (experimental parking/lock‑to‑lock steering torque results) (https://theses.fr/2017GREAT069.pdf#page=142)
+## Why Earth’s Coldest Air Is at a Research Station
+Watch: https://www.youtube.com/watch?v=oFWBcDhAiUM
+Summary: Earth’s coldest measured air is at a research station: Vostok, minus eighty‑nine point two Celsius.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#VostokStation #Antarctica #ColdestPlaceOnEarth #EarthScience #ClimateScience #Shorts #Shorts
+## Can 4 Steps Switch Your Brain to Day Mode?
+Watch: https://www.youtube.com/watch?v=PFqa5HUStbs
+Summary: A four step morning flips your brain from sleep to day mode by stacking sensors.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#Science #Circadian #Neuroscience #Habits #Shorts #CuriosityFiles #Shorts
+## Benny Bear’s Two‑Minute Brush Timer Song (Demo)
+Watch: https://www.youtube.com/watch?v=oPXiAKLU59Q
+Summary: Two‑minute brush timer song you can play at the sink.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#brushtheteeth #song #timer #parenting #healthyhabits #shorts #Shorts
 ## How Far Could You Throw on the Moon?
 Watch: https://www.youtube.com/watch?v=tDsE7CDT-qM
 Summary: In lunar gravity, a strong throw can fly nearly 1 km.
@@ -207,15 +261,15 @@ Chapters
   - Source: Neil Ashby, "Relativity in the Global Positioning System", Living Reviews in Rel (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/)
   - Source: Neil Ashby, "Relativity in the Global Positioning System", Living Reviews in Rel (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/)
   - Source: OpenStax (Astronomy 2e) — summary of GPS relativity numbers (https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity)
-## The 15% rule every child star lives under
-Watch: https://www.youtube.com/watch?v=rLgpxWYh-qA
-Summary: In California, fifteen percent of every child performer's paycheque gets locked in an account their parents can't touch. Here's why.
-
-Full video: https://youtu.be/7iPMpNj6RYE
-#ChildComedy #HowItWorks #CuriosityFiles #Shorts
 ## A 14-year-old can legally work exactly 3 hours on a school day
 Watch: https://www.youtube.com/watch?v=DbG2Ep_tYeI
 Summary: A fourteen-year-old in America can legally work three hours on a school day. Not four. Three. And the clock stops at seven p.m.
+
+Full video: https://youtu.be/7iPMpNj6RYE
+#ChildComedy #HowItWorks #CuriosityFiles #Shorts
+## The 15% rule every child star lives under
+Watch: https://www.youtube.com/watch?v=rLgpxWYh-qA
+Summary: In California, fifteen percent of every child performer's paycheque gets locked in an account their parents can't touch. Here's why.
 
 Full video: https://youtu.be/7iPMpNj6RYE
 #ChildComedy #HowItWorks #CuriosityFiles #Shorts
@@ -286,17 +340,17 @@ Watch: https://www.youtube.com/watch?v=ssvO9o8XzNI
 Summary: A chemist knocked a glass flask off a shelf, and it refused to shatter.
 
 #shorts #invention #science #howitworks #history #windshield #curiosity #Shorts
+## Roman Bridges Still Stand 2,000 Years Later. It Wasn't Luck.
+Watch: https://www.youtube.com/watch?v=BJRAHv2AhC4
+Summary: There's a bridge in Rome that's been carrying traffic since before Julius Caesar died.
+
+#shorts #science #history #engineering #rome #curiosityfiles #Shorts
 ## Why Basilisk Lizards Run on Water (and We Don’t)
 Watch: https://www.youtube.com/watch?v=WkYDlgzPJOo
 Summary: Basilisk lizards sprint on water. Why can’t we?
 
 Full video: https://youtu.be/OaVXr1ZTN-A
 #science #physics #fluiddynamics #Shorts
-## Roman Bridges Still Stand 2,000 Years Later. It Wasn't Luck.
-Watch: https://www.youtube.com/watch?v=BJRAHv2AhC4
-Summary: There's a bridge in Rome that's been carrying traffic since before Julius Caesar died.
-
-#shorts #science #history #engineering #rome #curiosityfiles #Shorts
 ## How the S-bend Saved Cities: Flush Toilets, Explained
 Watch: https://www.youtube.com/watch?v=FfeYxZ29YMM
 Summary: Your toilet is a tiny siphon that saved cities.

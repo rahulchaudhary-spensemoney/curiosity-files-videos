@@ -7,6 +7,83 @@
     <atom:link href="https://rahulchaudhary-spensemoney.github.io/curiosity-files-videos/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Parking vs Highway: Steering Torque, Measured</title>
+      <link>https://www.youtube.com/watch?v=eRWwKIAyJng</link>
+      <guid isPermaLink="false">yt:eRWwKIAyJng</guid>
+      <pubDate>Wed, 16 Dec 2026 21:30:38 +0000</pubDate>
+      <description>Parking no‑assist: ~45 N·m. Highway lane‑hold: ~10 N·m. Why?
+
+Full video: https://youtu.be/MCsaLgf3l7g
+#engineering #cars #physics #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=eRWwKIAyJng" medium="video" duration="26" />
+      <media:thumbnail url="https://i.ytimg.com/vi/eRWwKIAyJng/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Could You Hold a Lane With Dead Power Steering?</title>
+      <link>https://www.youtube.com/watch?v=6lIxUvdO4rU</link>
+      <guid isPermaLink="false">yt:6lIxUvdO4rU</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:46 +0000</pubDate>
+      <description>Power steering dies at 100 km/h—could you still hold a lane?
+
+Full video: https://youtu.be/MCsaLgf3l7g
+#engineering #cars #physics #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=6lIxUvdO4rU" medium="video" duration="27" />
+      <media:thumbnail url="https://i.ytimg.com/vi/6lIxUvdO4rU/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Manual Steering at Speed: Can You Do It?</title>
+      <link>https://www.youtube.com/watch?v=MCsaLgf3l7g</link>
+      <guid isPermaLink="false">yt:MCsaLgf3l7g</guid>
+      <pubDate>Tue, 15 Dec 2026 23:05:19 +0000</pubDate>
+      <description>Your power steering dies in the fast lane at 100 km/h. Can your hands keep a lane? The short answer—usually yes. Parking is the wrist killer; cruising is surprisingly manageable. In this explainer we put hard numbers on steering torque at speed and at a standstill, show why self‑aligning torque helps you on the move, and cite the sources you can read.
+
+Key receipts you’ll hear and see:
+- Regulators: NHTSA documents say loss of assist is the system’s safe‑state for EPS—mechanical steering remains, and owners are often instructed to stop, turn off the engine, wait ~10 s, and restart to clear a fault. Source: NHTSA PE12‑017 (owner restart instruction) p.13; NHTSA INOT‑EA04012 summary p.42.
+- Measured rolling effort: Lab tests measured about 4.9–5.5 N·m near centre with 205/55R15 tyres. Source: TU/e steering‑effort test report, Appendix B.1 results.
+- Typical steady torque: Textbook values for straight‑ahead driving are ~2–3 N·m at the wheel. Source: Vehicle Technology: Technical foundatio</description>
+      <media:content url="https://www.youtube.com/watch?v=MCsaLgf3l7g" medium="video" duration="681" />
+      <media:thumbnail url="https://i.ytimg.com/vi/MCsaLgf3l7g/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Why Earth’s Coldest Air Is at a Research Station</title>
+      <link>https://www.youtube.com/watch?v=oFWBcDhAiUM</link>
+      <guid isPermaLink="false">yt:oFWBcDhAiUM</guid>
+      <pubDate>Tue, 15 Dec 2026 17:33:39 +0000</pubDate>
+      <description>Earth’s coldest measured air is at a research station: Vostok, minus eighty‑nine point two Celsius.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#VostokStation #Antarctica #ColdestPlaceOnEarth #EarthScience #ClimateScience #Shorts #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=oFWBcDhAiUM" medium="video" duration="45" />
+      <media:thumbnail url="https://i.ytimg.com/vi/oFWBcDhAiUM/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Can 4 Steps Switch Your Brain to Day Mode?</title>
+      <link>https://www.youtube.com/watch?v=PFqa5HUStbs</link>
+      <guid isPermaLink="false">yt:PFqa5HUStbs</guid>
+      <pubDate>Tue, 15 Dec 2026 01:05:32 +0000</pubDate>
+      <description>A four step morning flips your brain from sleep to day mode by stacking sensors.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#Science #Circadian #Neuroscience #Habits #Shorts #CuriosityFiles #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=PFqa5HUStbs" medium="video" duration="43" />
+      <media:thumbnail url="https://i.ytimg.com/vi/PFqa5HUStbs/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Benny Bear’s Two‑Minute Brush Timer Song (Demo)</title>
+      <link>https://www.youtube.com/watch?v=oPXiAKLU59Q</link>
+      <guid isPermaLink="false">yt:oPXiAKLU59Q</guid>
+      <pubDate>Mon, 14 Dec 2026 17:38:06 +0000</pubDate>
+      <description>Two‑minute brush timer song you can play at the sink.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#brushtheteeth #song #timer #parenting #healthyhabits #shorts #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=oPXiAKLU59Q" medium="video" duration="32" />
+      <media:thumbnail url="https://i.ytimg.com/vi/oPXiAKLU59Q/maxresdefault.jpg" />
+    </item>
+    <item>
       <title>How Far Could You Throw on the Moon?</title>
       <link>https://www.youtube.com/watch?v=tDsE7CDT-qM</link>
       <guid isPermaLink="false">yt:tDsE7CDT-qM</guid>
@@ -293,18 +370,6 @@ Chapters
       <media:thumbnail url="https://i.ytimg.com/vi/iqtqlGVn1OE/maxresdefault.jpg" />
     </item>
     <item>
-      <title>The 15% rule every child star lives under</title>
-      <link>https://www.youtube.com/watch?v=rLgpxWYh-qA</link>
-      <guid isPermaLink="false">yt:rLgpxWYh-qA</guid>
-      <pubDate>Thu, 19 Nov 2026 03:51:18 +0000</pubDate>
-      <description>In California, fifteen percent of every child performer&#x27;s paycheque gets locked in an account their parents can&#x27;t touch. Here&#x27;s why.
-
-Full video: https://youtu.be/7iPMpNj6RYE
-#ChildComedy #HowItWorks #CuriosityFiles #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=rLgpxWYh-qA" medium="video" duration="47" />
-      <media:thumbnail url="https://i.ytimg.com/vi/rLgpxWYh-qA/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>A 14-year-old can legally work exactly 3 hours on a school day</title>
       <link>https://www.youtube.com/watch?v=DbG2Ep_tYeI</link>
       <guid isPermaLink="false">yt:DbG2Ep_tYeI</guid>
@@ -315,6 +380,18 @@ Full video: https://youtu.be/7iPMpNj6RYE
 #ChildComedy #HowItWorks #CuriosityFiles #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=DbG2Ep_tYeI" medium="video" duration="45" />
       <media:thumbnail url="https://i.ytimg.com/vi/DbG2Ep_tYeI/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>The 15% rule every child star lives under</title>
+      <link>https://www.youtube.com/watch?v=rLgpxWYh-qA</link>
+      <guid isPermaLink="false">yt:rLgpxWYh-qA</guid>
+      <pubDate>Thu, 19 Nov 2026 03:51:18 +0000</pubDate>
+      <description>In California, fifteen percent of every child performer&#x27;s paycheque gets locked in an account their parents can&#x27;t touch. Here&#x27;s why.
+
+Full video: https://youtu.be/7iPMpNj6RYE
+#ChildComedy #HowItWorks #CuriosityFiles #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=rLgpxWYh-qA" medium="video" duration="47" />
+      <media:thumbnail url="https://i.ytimg.com/vi/rLgpxWYh-qA/maxresdefault.jpg" />
     </item>
     <item>
       <title>Why a Kid Can Do Comedy but Can&#x27;t Flip Burgers</title>
@@ -394,6 +471,17 @@ SOURCES
       <media:thumbnail url="https://i.ytimg.com/vi/ssvO9o8XzNI/maxresdefault.jpg" />
     </item>
     <item>
+      <title>Roman Bridges Still Stand 2,000 Years Later. It Wasn&#x27;t Luck.</title>
+      <link>https://www.youtube.com/watch?v=BJRAHv2AhC4</link>
+      <guid isPermaLink="false">yt:BJRAHv2AhC4</guid>
+      <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
+      <description>There&#x27;s a bridge in Rome that&#x27;s been carrying traffic since before Julius Caesar died.
+
+#shorts #science #history #engineering #rome #curiosityfiles #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=BJRAHv2AhC4" medium="video" duration="38" />
+      <media:thumbnail url="https://i.ytimg.com/vi/BJRAHv2AhC4/maxresdefault.jpg" />
+    </item>
+    <item>
       <title>Why Basilisk Lizards Run on Water (and We Don’t)</title>
       <link>https://www.youtube.com/watch?v=WkYDlgzPJOo</link>
       <guid isPermaLink="false">yt:WkYDlgzPJOo</guid>
@@ -404,17 +492,6 @@ Full video: https://youtu.be/OaVXr1ZTN-A
 #science #physics #fluiddynamics #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=WkYDlgzPJOo" medium="video" duration="34" />
       <media:thumbnail url="https://i.ytimg.com/vi/WkYDlgzPJOo/maxresdefault.jpg" />
-    </item>
-    <item>
-      <title>Roman Bridges Still Stand 2,000 Years Later. It Wasn&#x27;t Luck.</title>
-      <link>https://www.youtube.com/watch?v=BJRAHv2AhC4</link>
-      <guid isPermaLink="false">yt:BJRAHv2AhC4</guid>
-      <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
-      <description>There&#x27;s a bridge in Rome that&#x27;s been carrying traffic since before Julius Caesar died.
-
-#shorts #science #history #engineering #rome #curiosityfiles #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=BJRAHv2AhC4" medium="video" duration="38" />
-      <media:thumbnail url="https://i.ytimg.com/vi/BJRAHv2AhC4/maxresdefault.jpg" />
     </item>
     <item>
       <title>How the S-bend Saved Cities: Flush Toilets, Explained</title>
