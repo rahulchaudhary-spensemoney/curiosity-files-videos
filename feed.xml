@@ -7,6 +7,45 @@
     <atom:link href="https://rahulchaudhary-spensemoney.github.io/curiosity-files-videos/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>How Can a Galaxy Be 33 Billion Light-Years Away?</title>
+      <link>https://www.youtube.com/watch?v=bPBAoa7aNTQ</link>
+      <guid isPermaLink="false">yt:bPBAoa7aNTQ</guid>
+      <pubDate>Tue, 22 Dec 2026 01:14:50 +0000</pubDate>
+      <description>The weird part is true: a galaxy can be about thirty-three billion light-years away even though the universe is only thirteen point eight billion years old.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#JWST #Space #Cosmology #ScienceShorts #Astronomy #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=bPBAoa7aNTQ" medium="video" duration="39" />
+      <media:thumbnail url="https://i.ytimg.com/vi/bPBAoa7aNTQ/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>How Small Is the Planck Length?</title>
+      <link>https://www.youtube.com/watch?v=aAsZzEZTtw4</link>
+      <guid isPermaLink="false">yt:aAsZzEZTtw4</guid>
+      <pubDate>Mon, 21 Dec 2026 22:44:01 +0000</pubDate>
+      <description>The wild part is not that the Planck length is tiny. It is that after quarks, you still have about twenty orders of magnitude left to fall.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#PlanckLength #Physics #ScienceShorts #QuantumPhysics #Space #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=aAsZzEZTtw4" medium="video" duration="45" />
+      <media:thumbnail url="https://i.ytimg.com/vi/aAsZzEZTtw4/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>How Did the First Bridges Stay Up?</title>
+      <link>https://www.youtube.com/watch?v=sr_iZHSSYqI</link>
+      <guid isPermaLink="false">yt:sr_iZHSSYqI</guid>
+      <pubDate>Mon, 21 Dec 2026 17:47:36 +0000</pubDate>
+      <description>The first bridges didn’t beat gravity with strength. They cheated with shape.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#ScienceShorts #Engineering #Bridge #Physics #History #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=sr_iZHSSYqI" medium="video" duration="36" />
+      <media:thumbnail url="https://i.ytimg.com/vi/sr_iZHSSYqI/maxresdefault.jpg" />
+    </item>
+    <item>
       <title>Could You Trust a Memory After 1 Detail?</title>
       <link>https://www.youtube.com/watch?v=2YKzwmgjRLM</link>
       <guid isPermaLink="false">yt:2YKzwmgjRLM</guid>
@@ -569,18 +608,6 @@ SOURCES
       <media:thumbnail url="https://i.ytimg.com/vi/BJRAHv2AhC4/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Why Basilisk Lizards Run on Water (and We Don’t)</title>
-      <link>https://www.youtube.com/watch?v=WkYDlgzPJOo</link>
-      <guid isPermaLink="false">yt:WkYDlgzPJOo</guid>
-      <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
-      <description>Basilisk lizards sprint on water. Why can’t we?
-
-Full video: https://youtu.be/OaVXr1ZTN-A
-#science #physics #fluiddynamics #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=WkYDlgzPJOo" medium="video" duration="34" />
-      <media:thumbnail url="https://i.ytimg.com/vi/WkYDlgzPJOo/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>How the S-bend Saved Cities: Flush Toilets, Explained</title>
       <link>https://www.youtube.com/watch?v=FfeYxZ29YMM</link>
       <guid isPermaLink="false">yt:FfeYxZ29YMM</guid>
@@ -602,6 +629,18 @@ Full video: https://youtu.be/OaVXr1ZTN-A
 #science #physics #fluiddynamics #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=zC8zGEKoIfA" medium="video" duration="38" />
       <media:thumbnail url="https://i.ytimg.com/vi/zC8zGEKoIfA/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Why Basilisk Lizards Run on Water (and We Don’t)</title>
+      <link>https://www.youtube.com/watch?v=WkYDlgzPJOo</link>
+      <guid isPermaLink="false">yt:WkYDlgzPJOo</guid>
+      <pubDate>Fri, 06 Nov 2026 18:26:19 +0000</pubDate>
+      <description>Basilisk lizards sprint on water. Why can’t we?
+
+Full video: https://youtu.be/OaVXr1ZTN-A
+#science #physics #fluiddynamics #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=WkYDlgzPJOo" medium="video" duration="34" />
+      <media:thumbnail url="https://i.ytimg.com/vi/WkYDlgzPJOo/maxresdefault.jpg" />
     </item>
     <item>
       <title>Can Humans Walk on Water? The Physics, No Hype</title>
