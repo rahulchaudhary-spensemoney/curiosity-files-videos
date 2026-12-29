@@ -1,6 +1,76 @@
 # Curiosity Files — Full AI Search Knowledge Index
 > how the universe, modern technology, physics paradoxes & everyday inventions actually work
 
+## Could You Throw a Paper Plane on the Moon?
+Watch: https://www.youtube.com/watch?v=uTuYFSv2Wsk
+Summary: A paper plane on the Moon would not glide at all. It would fly like a rock.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#ScienceShorts #Moon #Physics #Space #Aerodynamics #CuriosityFiles #Shorts
+## Why Did 15 PSI Win the Pressure Cooker Race?
+Watch: https://www.youtube.com/watch?v=BvgvuaFzEy0
+Summary: Fifteen psi won because it was fast enough to matter, but not so high that home kitchens turned into an engineering nightmare.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#ScienceShorts #PressureCooker #Engineering #Inventions #CuriosityFiles #Shorts
+## Why Lower Gravity Doesn't Save Wingsuits
+Watch: https://www.youtube.com/watch?v=Ayy-VNf-Txc
+Summary: The problem with wingsuiting on Mars is not your weight. It's the air.
+
+Full video: https://youtu.be/wnkWrbMwHVA
+#Mars #Physics #Wingsuit #Shorts
+## Centrifugal vs Axial: The First Jet Race
+Watch: https://www.youtube.com/watch?v=jt0kyo2eLJw
+Summary: Who invented the jet engine first?
+
+The short answer depends on what you mean by first.
+
+In this Curiosity Files story, we follow Frank Whittle and Hans von Ohain through the garages, patents, first flights, and engineering bottlenecks that turned the turbojet from an idea into a machine. The key twist: the earliest patent in this story and the first turbojet aircraft flight are not the same milestone.
+
+What this video covers:
+- Frank Whittle’s UK patent filing on 1930-01-16 and acceptance on 1931-04-16
+- Hans von Ohain and the Heinkel He 178 first turbojet aircraft flight on 1939-08-27
+- The Gloster E.28/39 official flight with the Whittle W.1X on 1941-05-15
+- Checkable thrust numbers from Smithsonian records
+- Why the real bottleneck was turbine heat and materials, not imagination
+- Why early centrifugal compressors mattered before axial designs took over later
+
+Primary sources and cited references:
+- RAF Museum / Royal Air Force Historical Society Journal 52, Whittle patent dates, p
+  - **A race that did not start as a race**: Before the sleek fighters and airport runways, the jet engine began as something much messier: two young engineers, in two different countries, both staring at the same limit. Piston aircraft could go faster, but only up to a point. More cy
+  - **A race that did not start as a race**: That is the part people remember. But the real story is not just who invented the jet engine. It is who found a way through the materials wall, the compressor problem, and the paperwork gap between idea and flight. And that twist is why the
+  - **Frank Whittle files first**: On January sixteenth, nineteen thirty, Frank Whittle filed a British patent application for a jet aircraft propulsion system. It was accepted on April sixteenth, nineteen thirty-one as British patent number three four seven, two zero six. T
+  - **Frank Whittle files first**: Whittle’s concept used a centrifugal compressor. Picture air entering the engine, then being flung outward by a spinning impeller, compressed, mixed with fuel, burned, and sent through a turbine that keeps the compressor turning. It was bul
+  - **But patents do not fly**: Here is the catch. A patent is not a working engine. It is a promise that physics might cooperate later. Whittle had the idea early, but money, support, and manufacturing all lagged behind. A jet is brutally simple on paper and brutally unf
+  - **Hans von Ohain takes a different path**: Meanwhile in Germany, Hans von Ohain was chasing the same dream by a different route. He worked with aircraft builder Ernst Heinkel, and his path is often described as the rival answer to Whittle’s. The common shorthand says Whittle was cen
+  - **Hans von Ohain takes a different path**: That caveat matters because audiences love a clean binary, but history is uglier than that. The real rivalry was not one neat compressor label against another. It was two engineering cultures trying to turn hot air into useful thrust before
+  - **Germany flies first**: Then came the first public milestone that settles one question and starts another. The Smithsonian states that the Heinkel He one seventy-eight made the world’s first flight of a turbojet-powered aircraft on August twenty-seventh, nineteen 
+  - Source: RAF Museum / Royal Air Force Historical Society Journal 52 (https://www.rafmuseum.org.uk/documents/Research/RAF-Historical-Society-Journals/Journal-52.pdf#page=93)
+  - Source: Smithsonian National Air and Space Museum (https://airandspace.si.edu/collection-objects/whittle-w1x-turbojet-engine/nasm_A19500082000)
+  - Source: Smithsonian National Air and Space Museum (https://airandspace.si.edu/collection-objects/whittle-w1x-turbojet-engine/nasm_A19500082000)
+  - Source: RAF Museum / Royal Air Force Historical Society Journal 32 (https://assets.rafmuseum.org.uk/documents/research/RAF-Historical-Society-Journals/Journal-32-Joint-US-UK-seminar.pdf#page=155)
+  - Source: Smithsonian National Air and Space Museum (https://airandspace.si.edu/collection-objects/heinkel-von-ohain-hes-3b-turbojet-engine-reproduction/nasm_A19810039000)
+## Could a Wingsuit Work on Mars?
+Watch: https://www.youtube.com/watch?v=JzDasIhgCUI
+Summary: A wingsuit on Mars sounds easier because gravity is lower. It's not.
+
+Full video: https://youtu.be/wnkWrbMwHVA
+#Mars #Physics #Wingsuit #Shorts
+## Could You Outsprint Water’s Run Limit on Earth?
+Watch: https://www.youtube.com/watch?v=0rqzWBIJJYA
+Summary: You do not lose to surface tension. You lose to a brutal power wall. To stay up, a human foot would need to slam water fast enough during a split-second contact that each step kicks down roughly your body weight.
+
+▶ Full video: https://youtu.be/OaVXr1ZTN-A
+
+#Physics #ScienceShorts #CuriosityFiles #WaterRunning #BasiliskLizard #MindBlowingScienceFacts #Shorts
+## Why humans cannot run on water
+Watch: https://www.youtube.com/watch?v=ve2Yg20IV_w
+Summary: Humans do not fail at running on water because of courage. We fail because of power.
+
+Full video: https://youtu.be/ii9asixOUDU
+#Physics #Science #Space #Shorts
 ## GPS clocks run fast and your map needs it
 Watch: https://www.youtube.com/watch?v=pIfseJJItr8
 Summary: Your phone works because orbit changes time by about thirty eight point five microseconds per day.
@@ -86,12 +156,6 @@ Summary: A simple warning can make false memories less likely.
 
 Full video: https://youtu.be/2YKzwmgjRLM
 #FalseMemory #MemoryScience #Psychology #Shorts
-## False memories can feel real
-Watch: https://www.youtube.com/watch?v=cLRBlhf22ok
-Summary: A false memory can feel just as vivid as a true one.
-
-Full video: https://youtu.be/2YKzwmgjRLM
-#FalseMemory #MemoryScience #Psychology #Shorts
 ## Could You Beat These 8 Physics Paradoxes
 Watch: https://www.youtube.com/watch?v=ii9asixOUDU
 Summary: Eight physics paradoxes and near-paradoxes that sound fake until you check the sources: why the night sky is dark, why GPS satellite clocks run fast, why a black hole can be “heard” only after translation, why humans cannot run on water on Earth, and why pressure is never the whole story by itself.
@@ -117,6 +181,12 @@ https://science.nasa.gov/solar-system/skywatching/night-sky-network/looking-beyo
   - Source: GPS.gov (https://www.gps.gov/gps-and-telling-time)
   - Source: NIST / GPS.gov (https://www.gps.gov/sites/default/files/2025-06/CGSICMeetings_Patla_Sept2024.pdf#page=10)
   - Source: NASA (https://www.nasa.gov/universe/new-nasa-black-hole-sonifications-with-a-remix/?linkId=163671494)
+## False memories can feel real
+Watch: https://www.youtube.com/watch?v=cLRBlhf22ok
+Summary: A false memory can feel just as vivid as a true one.
+
+Full video: https://youtu.be/2YKzwmgjRLM
+#FalseMemory #MemoryScience #Psychology #Shorts
 ## How Can a Galaxy Be 33 Billion Light-Years Away?
 Watch: https://www.youtube.com/watch?v=bPBAoa7aNTQ
 Summary: The weird part is true: a galaxy can be about thirty-three billion light-years away even though the universe is only thirteen point eight billion years old.
@@ -475,15 +545,15 @@ Chapters
   - Source: Neil Ashby, "Relativity in the Global Positioning System", Living Reviews in Rel (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/)
   - Source: Neil Ashby, "Relativity in the Global Positioning System", Living Reviews in Rel (https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/)
   - Source: OpenStax (Astronomy 2e) — summary of GPS relativity numbers (https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity)
-## A 14-year-old can legally work exactly 3 hours on a school day
-Watch: https://www.youtube.com/watch?v=DbG2Ep_tYeI
-Summary: A fourteen-year-old in America can legally work three hours on a school day. Not four. Three. And the clock stops at seven p.m.
-
-Full video: https://youtu.be/7iPMpNj6RYE
-#ChildComedy #HowItWorks #CuriosityFiles #Shorts
 ## The 15% rule every child star lives under
 Watch: https://www.youtube.com/watch?v=rLgpxWYh-qA
 Summary: In California, fifteen percent of every child performer's paycheque gets locked in an account their parents can't touch. Here's why.
+
+Full video: https://youtu.be/7iPMpNj6RYE
+#ChildComedy #HowItWorks #CuriosityFiles #Shorts
+## A 14-year-old can legally work exactly 3 hours on a school day
+Watch: https://www.youtube.com/watch?v=DbG2Ep_tYeI
+Summary: A fourteen-year-old in America can legally work three hours on a school day. Not four. Three. And the clock stops at seven p.m.
 
 Full video: https://youtu.be/7iPMpNj6RYE
 #ChildComedy #HowItWorks #CuriosityFiles #Shorts
@@ -510,11 +580,6 @@ SOURCES
   - Source: U.S. Department of Labor – Field Operations Handbook, Chapter 33 (Child Labor) (https://www.dol.gov/agencies/whd/field-operations-handbook/Chapter-33)
   - Source: SAG‑AFTRA (summary and text of Coogan Law) (https://www.sagaftra.org/membership-benefits/young-performers/coogan-law)
   - Source: Justia — California Family Code §6753 (Coogan Trust Account) (https://law.justia.com/codes/california/code-fam/division-11/part-3/chapter-3/section-6753/)
-## The Eye of God Nebula Is a Dying Star Seen Straight Down Its Throat
-Watch: https://www.youtube.com/watch?v=JTn-5mwtxt8
-Summary: That's not an eye. It's a star dying, and we're looking straight down its throat.
-
-#shorts #astronomy #space #universe #nebula #Shorts
 ## The 1679 pot that gave us the safety valve
 Watch: https://www.youtube.com/watch?v=gGdh_yN317w
 Summary: The safety valve on every steam boiler was invented for a pot of bones.
@@ -527,6 +592,11 @@ Summary: Your pressure cooker isn't hotter than your stove. It's hotter than wat
 
 Full video: https://youtu.be/NSVBIPZgTBY
 #science #howitworks #pressurecooker #Shorts
+## The Eye of God Nebula Is a Dying Star Seen Straight Down Its Throat
+Watch: https://www.youtube.com/watch?v=JTn-5mwtxt8
+Summary: That's not an eye. It's a star dying, and we're looking straight down its throat.
+
+#shorts #astronomy #space #universe #nebula #Shorts
 ## Why Does a Pressure Cooker Cut Time by 70%?
 Watch: https://www.youtube.com/watch?v=NSVBIPZgTBY
 Summary: A pressure cooker doesn't add more heat, it changes what water is allowed to do. Seal the pot, hold it at about 15 psi above atmospheric, and water's boiling point climbs from 100 °C to roughly 121 °C (250 °F). Because many cooking reactions roughly double in speed for every 10 °C, that modest jump can cut cooking times by around two thirds. In this file: the physics of vapour pressure, the Q10 rule of thumb (and its limits), Denis Papin's 1679 steam digester demonstrated at the Royal Society, the weighted safety valve that is widely credited as the first of its kind, how that idea fed into early steam engines, why modern cookers have four layers of safety, and what the hiss actually is.
